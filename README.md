@@ -17,3 +17,5 @@ Este projeto foi desenvolvido como parte do percurso educacional na DIO, focando
 Integração real de múltiplas APIs de IA.
 Criação de soluções ágeis para comunicação adaptativa.
 Domínio de fluxos de dados ponta a ponta (Input de Áudio → Output de Áudio).
+
+##https://colab.research.google.com/gist/dilenesg28/d594d56aaaa1a030b7550c3e4fc1a9a5/c-pia-de-assistente-de-voz-multi-idiomas-com-whisper-e-chatgpt.ipynb
